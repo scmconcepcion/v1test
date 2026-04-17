@@ -1,504 +1,197 @@
 <!DOCTYPE html>
 <html lang="ja">
-
 <head>
-
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>株式会社グローバルイノベーション</title>
 
-<title>社内イントラDX</title>
-
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
 <link rel="stylesheet" href="style.css">
-
-<link rel="stylesheet"
-href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
-
 </head>
-
 
 <body>
 
+<div class="promo">おすすめプラン：50,000円（人気No.1）</div>
 
-<!-- PROMO -->
 
-<div class="promo">
+<header class="header">
+  <div class="nav">
 
-おすすめ：すべての機能が使える人気プラン → 50,000円
+    <div class="logo-area">
+  
+    <a href="#home" class="logo-wrap">
+       <img src="images/logo.png" alt="GBI Logo">
+      <div class="company-text">
+      <span class="company-small-header">株式会社</span>
+      <span class="company-name-header">グローバルイノベーション</span>
+      </div>
+      </a> 
+    </div>
 
+    <div class="nav-right">
+      <nav>
+        <a href="#home"><i class="fa-solid fa-house"></i> ホーム</a>
+        <a href="#"><i class="fa-solid fa-building"></i> 会社について</a>
+        <a href="#"><i class="fa-solid fa-laptop-code"></i> サービス</a>
+        <a href="#"><i class="fa-solid fa-box"></i> 製品</a>
+       </nav>
+      <a href="#contact" class="btn-support">お問い合わせ</a>
+    
+    </div>
+
+  </div>
+</header>
+
+<section id="home" class="hero">
+  <div class="hero-content">
+
+    <div class="hero-text">
+    <h1 class="product-name">IntraOne</h1>
+
+    <h2 class="tagline">
+        社内業務を、<br>
+        もっとシンプルに。
+    </h2>
+      <p>勤怠・チャット・日報・顧客管理まで、すべてを一つに集約</p>
+      <a href="#plan" class="btn-primary">プランを見る</a>
+
+      <div class="hero-services">
+        <div><i class="fa-solid fa-laptop-code"></i> Web制作</div>
+        <div><i class="fa-solid fa-shield-halved"></i> セキュリティ</div>
+        <div><i class="fa-solid fa-headset"></i> ITサポート</div>
+        <div><i class="fa-solid fa-briefcase"></i> コンサル</div>
+      </div>
+    </div>
+
+    <div class="hero-image">
+      <img src="your-illustration.png">
+    </div>
+
+    <div class="glow glow1"></div>
+    <div class="glow glow2"></div>
+    <div class="particles"></div>
+    <div class="particles">
+  <span></span><span></span><span></span><span></span><span></span>
 </div>
-
-
-
-<!-- HERO -->
-
-<section class="hero">
-
-<h1>
-
-社内業務をもっとシンプルに
-
-</h1>
-
-<p>
-
-打刻・チャット・日報・情報共有まで<br>
-
-すべて1つのポータルで管理
-
-</p>
-
-<button>
-
-無料で相談する
-
-</button>
-
-</section>
-
-
-
-<!-- INTRO -->
-
-<section class="intro">
-
-<h2>
-
-メイン商品：社内イントラサイト
-
-</h2>
-
-<p>
-
-会社の情報共有・業務管理を
-1つにまとめるクラウドポータル
-
-</p>
-
-</section>
-
-
-
-<!-- FEATURES -->
-
-<section class="features">
-
-<h2>
-
-主な機能
-
-</h2>
-
-
-
-<div class="grid">
-
-
-<div class="card">
-
-<i class="fa-solid fa-clock"></i>
-
-<h3>勤怠管理</h3>
-
-<p>
-
-出勤・退勤を簡単管理
-
-</p>
-
-</div>
-
-
-
-<div class="card">
-
-<i class="fa-solid fa-comments"></i>
-
-<h3>社内チャット</h3>
-
-<p>
-
-リアルタイムで連絡
-
-</p>
-
-</div>
-
-
-
-<div class="card">
-
-<i class="fa-solid fa-newspaper"></i>
-
-<h3>社内報</h3>
-
-<p>
-
-ニュース共有
-
-</p>
-
-</div>
-
-
-
-<div class="card">
-
-<i class="fa-solid fa-calendar"></i>
-
-<h3>カレンダー</h3>
-
-<p>
-
-スケジュール管理
-
-</p>
-
-</div>
-
-
-
-<div class="card">
-
-<i class="fa-solid fa-robot"></i>
-
-<h3>AI日報</h3>
-
-<p>
-
-AIが文章作成をサポート
-
-</p>
-
-</div>
-
-
-
-<div class="card">
-
-<i class="fa-solid fa-bell"></i>
-
-<h3>通知機能</h3>
-
-<p>
-
-重要情報をお知らせ
-
-</p>
-
-</div>
-
-
-
-<div class="card">
-
-<i class="fa-solid fa-users"></i>
-
-<h3>メンバー管理</h3>
-
-<p>
-
-管理者権限で編集
-
-</p>
-
-</div>
-
-
-
-<div class="card">
-
-<i class="fa-solid fa-address-book"></i>
-
-<h3>連絡先管理</h3>
-
-<p>
-
-社員・顧客情報整理
-
-</p>
-
-</div>
-
-
-
-<div class="card">
-
-<i class="fa-solid fa-shield"></i>
-
-<h3>緊急連絡先</h3>
-
-<p>
-
-すぐ確認可能
-
-</p>
-
-</div>
-
-
-
 </div>
 
 </section>
 
+<section id="plan" class="pricing">
+<h2>プラン</h2>
+<div class="plans">
 
+<div class="plan" onclick="showFeatures('light', this)">
+<h3>ライト</h3>
+<h1>30,000円</h1>
+<ul>
+<li>勤怠管理</li>
+<li>社内チャット</li>
+<li>カレンダー</li>
+<li>通知機能</li>
+</ul>
+<p class="more">もっと見る</p>
+</div>
 
-<!-- BENEFIT -->
+<div class="plan recommended" onclick="showFeatures('standard', this)">
+<div class="badge">おすすめ</div>
+<h3>スタンダード</h3>
+<h1>50,000円</h1>
+<ul>
+<li>勤怠管理</li>
+<li>社内チャット</li>
+<li>社内報</li>
+<li>カレンダー</li>
+<li>AI日報</li>
+<li>通知機能</li>
+<li>メンバー管理</li>
+<li>連絡先管理</li>
+<li>緊急連絡先</li>
+</ul>
+<p class="more">もっと見る</p>
+</div>
 
-<section class="benefit">
-
-<h2>
-
-業務をもっと効率化
-
-</h2>
-
-<p>
-
-複数のツールを1つにまとめて
-
-作業時間を削減
-
-</p>
-
+</div>
 </section>
 
-
-
-<!-- OPTION SERVICES -->
+<section class="features" id="featuresSection">
+<h2>主な機能</h2>
+<div class="feature-grid" id="featureGrid"></div>
+</section>
 
 <section class="options">
-
-<h2>
-
-オプションサービス
-
-</h2>
-
-<p>
-
-イントラ導入と合わせてサポート可能
-
+<h2>オプションサービス</h2>
+<p class="sub">
+イントラ導入と合わせてサポート可能<br>
+<span class="highlight">お客様の課題に合わせた最適なITサービスをご提案します</span>
 </p>
-
-
 
 <div class="option-grid">
 
-
-
-<div class="option-card">
-
-<i class="fa-solid fa-file-excel"></i>
-
-<h3>
-
-Excel・Word ワンポイント講座
-
-</h3>
-
-<p>
-
-よく使う機能を
-分かりやすくサポート
-
-</p>
-
-</div>
-
-
-
-<div class="option-card">
-
-<i class="fa-solid fa-wifi"></i>
-
-<h3>
-
-Wi-Fi環境改善
-
-</h3>
-
-<p>
-
-通信トラブルや速度改善
-
-</p>
-
-</div>
-
+<div class="option-card"><i class="fa-solid fa-file-excel"></i><h3>Excel講座</h3><p>業務効率アップ</p></div>
+<div class="option-card"><i class="fa-solid fa-wifi"></i><h3>Wi-Fi改善</h3><p>通信環境を最適化</p></div>
+<div class="option-card"><i class="fa-solid fa-laptop-code"></i><h3>Web制作</h3><p>サイト制作対応</p></div>
+<div class="option-card"><i class="fa-solid fa-shield-halved"></i><h3>セキュリティ</h3><p>安全な環境構築</p></div>
+<div class="option-card"><i class="fa-solid fa-headset"></i><h3>ITサポート</h3><p>運用支援</p></div>
+<div class="option-card"><i class="fa-solid fa-lightbulb"></i><h3>ITコンサル</h3><p>DX推進</p></div>
 
 
 </div>
-
 </section>
 
-
-
-<!-- PRICING -->
-
-<section class="pricing">
-
-<h2>
-
-料金プラン
-
-</h2>
-
-
-
-<div class="plans">
-
-
-
-<div class="plan">
-
-<h3>
-
-ライト
-
-</h3>
-
-<h1>
-
-30,000円
-
-</h1>
-
-
-<ul>
-
-<li>勤怠管理</li>
-
-<li>チャット</li>
-
-<li>カレンダー</li>
-
-</ul>
-
-
-
-<button>
-
-相談する
-
-</button>
-
-</div>
-
-
-
-
-<div class="plan recommended">
-
-
-<div class="badge">
-
-おすすめ
-
-</div>
-
-
-
-<h3>
-
-スタンダード
-
-</h3>
-
-
-<h1>
-
-50,000円
-
-</h1>
-
-
-
-<p>
-
-すべての機能が利用可能
-
-</p>
-
-
-
-<ul>
-
-<li>勤怠管理</li>
-
-<li>社内チャット</li>
-
-<li>社内報</li>
-
-<li>カレンダー</li>
-
-<li>AI日報</li>
-
-<li>通知</li>
-
-<li>メンバー管理</li>
-
-<li>顧客情報</li>
-
-</ul>
-
-
-
-<button>
-
-このプランを選ぶ
-
-</button>
-
-
-</div>
-
-
-
-</div>
-
+<section id="contact" class="contact">
+  <h2>お問い合わせ</h2>
+
+  <form>
+    <input type="text" placeholder="会社名">
+    <input type="email" placeholder="メールアドレス">
+    <textarea placeholder="お問い合わせ内容"></textarea>
+    <button>送信</button>
+  </form>
 </section>
 
+<script>
+let currentPlan=null;
+function showFeatures(plan,el){
+const grid=document.getElementById("featureGrid");
+const section=document.getElementById("featuresSection");
+document.querySelectorAll(".plan").forEach(p=>p.classList.remove("active"));
+if(currentPlan===plan){section.style.display="none";currentPlan=null;return;}
+el.classList.add("active");currentPlan=plan;
+
+const features={
+light:[["fa-clock","勤怠管理"],["fa-comments","社内チャット"],["fa-calendar","カレンダー"],["fa-bell","通知機能"]],
+standard:[["fa-clock","勤怠管理"],["fa-comments","社内チャット"],["fa-newspaper","社内報"],["fa-calendar","カレンダー"],["fa-robot","AI日報"],["fa-bell","通知機能"],["fa-users","メンバー管理"],["fa-address-book","連絡先管理"],["fa-shield-halved","緊急連絡先"]]
+};
+
+grid.innerHTML="";
+features[plan].forEach(f=>{
+grid.innerHTML+=`<div class="feature-card"><i class="fa-solid ${f[0]}"></i><p>${f[1]}</p></div>`;
+});
+
+section.style.display="block";
+}
+</script>
+
+<a href="#home" class="back-to-top">
+  ↑
+</a>
 
 
+<footer id="footer">
 
-<!-- CONTACT -->
+  <div id="footerMenu">
+    <a href="#home">ホーム</a>
+    <a href="#plan">プラン</a>
+    <a href="#contact">お問い合わせ</a>
+  </div>
 
-<section class="contact">
-
-<h2>
-
-お問い合わせ
-
-</h2>
-
-
-<input placeholder="会社名">
-
-<input placeholder="メール">
-
-<textarea placeholder="ご相談内容"></textarea>
-
-
-<button>
-
-送信
-
-</button>
-
-
-</section>
-
-
-
-<footer>
-
-© 2026 社内イントラDX
+  <div class="copyright">
+    Copyright &#169; 2026 株式会社グローバルイノベーション All Rights Reserved.
+  </div>
 
 </footer>
 
-
-
 </body>
-
 </html>
